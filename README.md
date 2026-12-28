@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hola, soy Luis Ardila 👋
 
-<!--
-**luisardiladev/luisardiladev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero de Software con más de 14 años construyendo productos digitales, combinando desarrollo web, diseño y arquitectura de software.
 
-Here are some ideas to get you started:
+Aquí encontrarás los repositorios, demos y casos prácticos que acompañan mis artículos y videos sobre **arquitectura, rendimiento, seguridad web y sistemas en producción**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 Ecosistema ArdilaDev
+
+- **Blog y Roadmaps:** [ardiladev.com](https://www.ardiladev.com)
+- **YouTube:** [@luisardiladev](https://www.youtube.com/@luisardiladev)
+- **LinkedIn:** [linkedin.com/in/luisardiladev](https://www.linkedin.com/in/luisardiladev/)
+- **X:** [@luisardiladev](https://x.com/luisardiladev)
+- **Contacto:** contacto@ardiladev.com
